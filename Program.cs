@@ -1,5 +1,15 @@
-﻿// ================== ЛИЧНЫЙ ПРОЕКТ (Лаба 1) ==================
-Movie realsteel = new Movie("Живая сталь", 2011);
+﻿Movie realsteel = new Movie("Живая сталь", 2011);
+
+Console.WriteLine($"До просмотра: {realsteel.MinutesWatched} мин.");
+
+realsteel.AddWatchTime(120); 
+realsteel.AddWatchTime(-10);  
+realsteel.Rate(8);            
+realsteel.Rate(11);           
+
+Console.WriteLine($"После просмотра: {realsteel.MinutesWatched} мин., Рейтинг: {realsteel.Rating}");
+Console.WriteLine($"Фильм просмотрен полностью: {realsteel.IsWatched()}");
+
 Movie matrix = new Movie("Матрица", 1999);
 Movie oneone = new Movie("1+1", 2011);
 
