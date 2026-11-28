@@ -9,6 +9,9 @@ realsteel.Rate(11);
 
 Console.WriteLine($"После просмотра: {realsteel.MinutesWatched} мин., Рейтинг: {realsteel.Rating}");
 Console.WriteLine($"Фильм просмотрен полностью: {realsteel.IsWatched()}");
+Movie empty = new Movie("   ", 1800);
+Console.WriteLine($"Очищенное имя: [{realsteel.Title}]");
+Console.WriteLine($"Пустое имя: [{empty.Title}], год: {empty.Year}");
 
 Movie matrix = new Movie("Матрица", 1999);
 Movie oneone = new Movie("1+1", 2011);
