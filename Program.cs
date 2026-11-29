@@ -20,3 +20,14 @@ Console.WriteLine(">>> Фильмы <<<");
 Console.WriteLine($"Название: {realsteel.Title}, Год: {realsteel.Year}, Рейтинг: {realsteel.Rating}, Просмотрен: {realsteel.IsFinished}");
 Console.WriteLine($"Название: {matrix.Title}, Год: {matrix.Year}, Рейтинг: {matrix.Rating}, Просмотрен: {matrix.IsFinished}");
 Console.WriteLine($"Название: {oneone.Title}, Год: {oneone.Year}, Рейтинг: {oneone.Rating}, Просмотрен: {oneone.IsFinished}");
+
+FilmCollection collection = new FilmCollection("Моя коллекция");
+collection.AddMovie(new Movie("Живая сталь", 2011));
+collection.AddMovie(new Movie("Матрица", 1999));
+
+List<Movie> movies = collection.GetMovies();
+Console.WriteLine($">>> {collection.Name} <<<");
+
+foreach (Movie movie in movies) {
+    Console.WriteLine($"Фильм: {movie.Title} ({movie.Year})");
+}
