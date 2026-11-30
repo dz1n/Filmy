@@ -41,3 +41,12 @@ if (found != null) {
 } else {
     Console.WriteLine("Фильм не найден");
 }
+
+WatchSession session = new WatchSession(1);
+
+Console.WriteLine($"Назначен фильм: {session.TryStart(realsteel)}");
+realsteel.AddWatchTime(120);
+Console.WriteLine($"Сеанс завершен: {session.TryFinish()}");
+Console.WriteLine($"Повторное завершение: {session.TryFinish()}"); // False
+
+Console.WriteLine($"Фильм досмотрен: {realsteel.IsFinished}"); // True
