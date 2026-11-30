@@ -31,3 +31,13 @@ Console.WriteLine($">>> {collection.Name} <<<");
 foreach (Movie movie in movies) {
     Console.WriteLine($"Фильм: {movie.Title} ({movie.Year})");
 }
+
+Console.WriteLine($"Добавлен дубликат: {collection.AddMovie(new Movie("ЖИВАЯ СТАЛЬ", 2011))}");
+Console.WriteLine($"Всего фильмов: {collection.MovieCount}");
+
+Movie? found = collection.FindMovie("  матрица ");
+if (found != null) {
+    Console.WriteLine($"Найден фильм: {found.Title}");
+} else {
+    Console.WriteLine("Фильм не найден");
+}
